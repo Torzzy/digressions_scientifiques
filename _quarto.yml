@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Digressions scientifiques"
+  navbar:
+    right:
+      - text: "À propos"
+        href: about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    html-math-method: katex
+    reference-location: margin
+    citation-location: margin
+

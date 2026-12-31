@@ -1,0 +1,16 @@
+---
+title: "Digressions scientifiques"
+listing:
+  id: articles
+  contents: posts
+  sort: "date desc"
+  type: default
+---
+
+Juste des idées, calculs reformulés pour me convaincre moi-même que je comprends quelque chose...
+
+::: {#articles}
+:::
+
+Test en bas.
+

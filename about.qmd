@@ -1,0 +1,17 @@
+---
+title: "À propos"
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/Torzzy
+    - icon: envelope
+      text: Contact
+      href: mailto:tomdauve@gmail.com
+---
+
+Bienvenue sur ce blog dédié à la **vulgarisation mathématique et physique**.
+
+L'objectif ici est d'expliquer certains concepts scientifiques comme je me l'expliquerais moi-même. Le but étant de démystifier certains concepts parfois flous dans l'imaginaire collectif (et dans le mien aussi ;)). Pour suivre les explications il est grandement recommandé de connaître les règles d'analyses de base (dérivation, continuité etc...) et d'avoir des bases d'algèbre linéaire (matrices, etc...). En espérant que certains y trouvent du sens !
+

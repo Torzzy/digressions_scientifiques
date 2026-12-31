@@ -1,0 +1,35 @@
+/* Colonne de lecture confortable */
+main.content {
+  max-width: 2000;
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+
+/* Aérer les blocs d'équations */
+.katex-display {
+  margin: 1.8em 0;
+  padding: 1em;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Classes pratiques pour colorier tes variables */
+.rouge { color: #e63946; font-weight: 600; }
+.bleu  { color: #1d3557; font-weight: 600; }
+.vert  { color: #2a9d8f; font-weight: 600; }
+
+.quarto-listing .logo-titre,
+.listing-title .logo-titre {
+  display: none !important;
+}
+
+h1.title .logo-titre {
+  height: 8em;          /* S'adapte automatiquement à la hauteur du texte du titre */
+  width: auto;
+  vertical-align: middle;
+  margin-right: 12px;
+  border-radius: 6px;     /* Optionnel : arrondit légèrement les bords de la photo */
+  display: inline-block;
+}
+
+
