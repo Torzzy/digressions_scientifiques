@@ -12,5 +12,3 @@ Juste des idées, calculs reformulés pour me convaincre moi-même que je compre
 ::: {#articles}
 :::
 
-Test en bas.
-
